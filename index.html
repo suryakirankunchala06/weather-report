@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Forecast App</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />    
+</head>
+
+<body class="weather-body flex flex-col items-center min-h-screen p-5 text-white">
+
+  <header class="mb-6 text-center">
+    <h1 class="text-4xl font-bold drop-shadow-md">Weather Forecast</h1>
+    <p class="text-base opacity-90">Check live weather updates by city or location</p>
+  </header>
+
+  <main class="w-full max-w-lg bg-white bg-opacity-20 backdrop-blur-md rounded-2xl shadow-xl p-6">
+    <div class="flex items-center gap-2 mb-4">
+      <input id="cityInput" type="text" placeholder="Enter city name" 
+             class="flex-grow p-2 rounded text-black focus:ring focus:ring-indigo-400">
+      <button id="searchBtn" 
+              class="px-4 py-2 bg-indigo-700 hover:bg-indigo-900 rounded-lg transition">Search</button>
+      <button id="locBtn" 
+              class="px-3 py-2 bg-gray-700 hover:bg-gray-900 rounded-lg transition" title="Use current location">📍</button>
+    </div>
+
+    <div id="recentCitiesWrapper" class="mb-4">
+      <select id="recentCities" class="w-full p-2 rounded text-black hidden">
+        <option value="">Recently searched cities</option>
+      </select>
+    </div>
+
+    <div id="weatherDisplay" class="space-y-4"></div>
+  </main>
+
+  <div id="errorMsg" class="error-popup hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

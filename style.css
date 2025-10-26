@@ -1,0 +1,45 @@
+
+.weather-body {
+  background: linear-gradient(to right, #2563eb, #4f46e5);
+  transition: background-image 1s ease-in-out, background-color 1s ease-in-out;
+  background-size: cover;
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+#weatherDisplay > div {
+  animation: fadeIn 0.8s ease;
+}
+
+
+.error-popup {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(220, 38, 38, 0.9);
+  color: white;
+  font-weight: 600;
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: opacity 0.5s;
+}
+
+
+body.sunny {
+  background-image: url('/sunny\ day.jpg');
+}
+body.cloudy {
+  background-image: url('/cloudy\ day.jpg');
+}
+body.rainy {
+  background-image: url('/rainy\ day.jpg');
+}
+body.snowy {
+  background-image: url('/snowey\ day.jpeg');
+}
